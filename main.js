@@ -4,6 +4,9 @@ var app = new Vue({
   data: {
     iframes: [
       {
+        url: `${base}fed-2027/fed-2027.html`,
+        label: "FedGIS 2027",
+      }, {
         url: `${base}uc-2026/uc-2026.html`,
         label: "UC 2026",
       }, {
